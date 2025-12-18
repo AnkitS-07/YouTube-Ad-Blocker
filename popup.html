@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <h3>YouTube Ad Controller</h3>
+
+  <label>
+    <input type="checkbox" id="enabled">
+    Enable Extension
+  </label>
+
+  <hr>
+
+  <label>Ad Handling Mode:</label>
+  <select id="mode">
+    <option value="speed">Speed Up</option>
+    <option value="mute">Mute</option>
+    <option value="both">Speed + Mute</option>
+  </select>
+
+  <label>Ad Speed (×):</label>
+  <input type="number" id="adSpeed" min="2" max="16">
+
+  <button id="save">Save</button>
+
+  <p class="hint">Shortcut: Alt + A</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
