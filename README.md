@@ -127,7 +127,16 @@ This extension is **not affiliated with or endorsed by YouTube**.
 
 ---
 
-## 👤 Author
+## 📄 License
 
-Built with 💡 by **Ankit Sarkar**
+Standard MIT License
+
+---
+
+**Author:** Ankit Sarkar  
+**Project:** YouTube Ad-Controller  
+**Date:** December 2025
+
+
+---
 
